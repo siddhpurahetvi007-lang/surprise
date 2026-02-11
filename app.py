@@ -135,7 +135,7 @@ elif st.session_state.page == 2:
 
     with col1:
         if st.button("❤️ Yes ❤️"):
-            st.success("You just made your day better baby..😉 💖")
+            
             st.balloons()
             st.session_state.page=3
             st.rerun()
@@ -143,11 +143,12 @@ elif st.session_state.page == 2:
     with col2:
         if st.button("💖 Of course 💖"):
             st.balloons()
-            st.session_state.page=3
+            st.session_state.page=4
             st.rerun()
 
 
 elif st.session_state.page == 3:
+    st.balloons()
 
     components.html(
         """
@@ -162,10 +163,49 @@ elif st.session_state.page == 3:
             <h1 style="color:#c9184a;">💞 Forever Us 💞</h1>
 
             <p style="font-size:20px;">
-                This is how I feel every time I’m with you…
+                This is how I feel every time I’m with you…"You just made your day better baby..😉 💖"
             </p>
 
             <img src="https://i.pinimg.com/originals/94/da/f4/94daf4fcc45a4afb878e1f9379d3b6fc.gif"
+                 style="width:260px; margin-top:25px; border-radius:15px;">
+
+            <p style="font-size:18px; font-style:italic;">
+                Wrapped in love. Safe. Home. Always. ❤️
+            </p>
+        </div>
+        """,
+        height=650
+    )
+    if st.button("⬅️ Back to Start"):
+        st.session_state.page = 1
+        st.rerun()
+
+
+    if st.button("⬅️ Back to Love"):
+        st.session_state.page = 1
+        st.rerun()
+        
+elif st.session_state.page == 4:
+    st.balloons()
+    st.snow()
+
+    components.html(
+        """
+        <div style="
+            background:#F7A5A5;
+            padding:40px;
+            border-radius:25px;
+            text-align:center;
+            font-family: Georgia, serif;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        ">
+            <h1 style="color:#c9184a;">💞 Forever Us 💞</h1>
+
+            <p style="font-size:20px;">
+                By The Way I already knew the answer😁.. 💖"
+            </p>
+
+            <img src="https://gifdb.com/images/thumbnail/bear-hug-kiss-bubu-dudu-pdyvjfqgohc9pk18.gif"
                  style="width:260px; margin-top:25px; border-radius:15px;">
 
             <p style="font-size:18px; font-style:italic;">
